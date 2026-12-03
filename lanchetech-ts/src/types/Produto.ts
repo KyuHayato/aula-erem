@@ -1,23 +1,9 @@
-export type Categoria = 
-    |'massas'
-    | 'comida japonesa'
-    | 'sobremesa'
-    | 'salgado'
-    | 'bebida'
-
-export interface Produto {
-    nome: string;
-    preco: number;
-    quantidade: number;
-    categoria: string;
-    descricao?: string; // Campo opcional
+export interface ProdutoDTO {
+  id: number;
+  nome: string;
+  preco: number;
+  estoque: number;
+  ativo: boolean;
 }
-
-let produto1: Produto;
-
-produto1 = {
-    nome: 'X-Tudo',
-    preco: 15.00,
-    quantidade: 25,
-    categoria: 'salgado'
-};
+export type FiltroProduto = 
+"todos" | "disponiveis" | "indisponiveis";

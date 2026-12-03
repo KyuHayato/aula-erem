@@ -1,4 +1,3 @@
-import type{ Categoria } from "./Produto.ts";
 // [MANTÉM IGUAL]: RF05.1 - Subtotal individual
 function calcularSubtotalItem(preco: number, quantidade: number): number {
   return preco * quantidade;
