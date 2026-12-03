@@ -65,4 +65,5 @@ export class Produto {
       ativo: this.ativo,
     };
   }
-}
+} 
+
